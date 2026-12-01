@@ -1,0 +1,27 @@
+# Default configuration (identical to the dataclass defaults in slice_safety_shield/config.py).
+# Any key can be overridden: python -m slice_safety_shield h1 --config configs/my.yaml
+sim:
+  dt: 0.1                 # control period (s)
+  n_prb: 106
+  load_multiplier: 1.0
+  fault_rate: 0.000667    # random capacity faults per slot (1/1500)
+  max_fault_severity: 0.6
+telemetry:
+  kpm_sigma: 0.03
+  cqi_sigma: 0.05
+  core_sigma: 0.02
+  core_delay: 1           # assumption A1: core counters arrive 1 slot late
+  nb_sigma: 0.12
+  nb_enabled: true        # nu = 3 (true) or nu = 2 (false)
+estimator:
+  kappa: 3.0              # honest-noise interval half-width (sigma units)
+  budget_b: 1             # max number of compromised independent state sources
+  use_trust: true
+  use_dynamics: true
+  use_prediction: true
+shield:
+  margin_quantile: 0.95
+  growth_quantile: 0.95
+  fallback_enter: 2
+  fallback_exit: 5
+episode_len: 2000

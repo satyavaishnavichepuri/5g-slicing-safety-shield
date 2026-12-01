@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+scratch/
+.pytest_cache/
+results/experiments.log
+
+results/*.log
+results/test_run.txt

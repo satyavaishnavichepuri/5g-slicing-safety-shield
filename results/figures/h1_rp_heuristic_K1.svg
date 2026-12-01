@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Inter,Segoe UI,Arial" font-size="12">
+<rect width="720" height="420" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="600" fill="#111827">Retained protection under K1 KPM falsification (heuristic, nu=3)</text>
+<line x1="70" x2="530" y1="360.0" y2="360.0" stroke="#e5e7eb"/>
+<text x="62" y="364.0" text-anchor="end" fill="#4b5563">-0.5</text>
+<line x1="70" x2="530" y1="280.0" y2="280.0" stroke="#e5e7eb"/>
+<text x="62" y="284.0" text-anchor="end" fill="#4b5563">0</text>
+<line x1="70" x2="530" y1="200.0" y2="200.0" stroke="#e5e7eb"/>
+<text x="62" y="204.0" text-anchor="end" fill="#4b5563">0.5</text>
+<line x1="70" x2="530" y1="120.0" y2="120.0" stroke="#e5e7eb"/>
+<text x="62" y="124.0" text-anchor="end" fill="#4b5563">1</text>
+<line x1="70" x2="530" y1="40.0" y2="40.0" stroke="#e5e7eb"/>
+<text x="62" y="44.0" text-anchor="end" fill="#4b5563">1.5</text>
+<line x1="70.0" x2="70.0" y1="360" y2="365" stroke="#6b7280"/>
+<text x="70.0" y="379" text-anchor="middle" fill="#4b5563">1</text>
+<line x1="135.7" x2="135.7" y1="360" y2="365" stroke="#6b7280"/>
+<text x="135.7" y="379" text-anchor="middle" fill="#4b5563">2</text>
+<line x1="267.1" x2="267.1" y1="360" y2="365" stroke="#6b7280"/>
+<text x="267.1" y="379" text-anchor="middle" fill="#4b5563">4</text>
+<line x1="530.0" x2="530.0" y1="360" y2="365" stroke="#6b7280"/>
+<text x="530.0" y="379" text-anchor="middle" fill="#4b5563">8</text>
+<line x1="70" x2="530" y1="360" y2="360" stroke="#6b7280"/>
+<line x1="70" x2="70" y1="40" y2="360" stroke="#6b7280"/>
+<text x="300.0" y="406" text-anchor="middle" fill="#111827">attack magnitude eps (x honest noise sigma)</text>
+<text transform="translate(18,200.0) rotate(-90)" text-anchor="middle" fill="#111827">RP (1 = full protection)</text>
+<line x1="70" x2="530" y1="120.0" y2="120.0" stroke="#9ca3af" stroke-dasharray="5,4"/>
+<text x="526" y="116.0" text-anchor="end" fill="#6b7280">full</text>
+<line x1="70" x2="530" y1="168.0" y2="168.0" stroke="#9ca3af" stroke-dasharray="5,4"/>
+<text x="526" y="164.0" text-anchor="end" fill="#6b7280">0.7</text>
+<line x1="70" x2="530" y1="232.0" y2="232.0" stroke="#9ca3af" stroke-dasharray="5,4"/>
+<text x="526" y="228.0" text-anchor="end" fill="#6b7280">0.3</text>
+<polygon points="70.0,111.2 135.7,105.4 267.1,90.9 530.0,110.9 530.0,173.4 267.1,109.3 135.7,112.3 70.0,115.8" fill="#2563eb" fill-opacity="0.12"/>
+<path d="M70.0,113.8 L135.7,109.3 L267.1,101.4 L530.0,146.9" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="70.0" cy="113.8" r="3" fill="#2563eb"/>
+<circle cx="135.7" cy="109.3" r="3" fill="#2563eb"/>
+<circle cx="267.1" cy="101.4" r="3" fill="#2563eb"/>
+<circle cx="530.0" cy="146.9" r="3" fill="#2563eb"/>
+<polygon points="70.0,113.0 135.7,105.8 267.1,80.5 530.0,40.0 530.0,40.0 267.1,96.8 135.7,110.6 70.0,115.7" fill="#dc2626" fill-opacity="0.12"/>
+<path d="M70.0,114.4 L135.7,108.3 L267.1,89.6 L530.0,40.0" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="70.0" cy="114.4" r="3" fill="#dc2626"/>
+<circle cx="135.7" cy="108.3" r="3" fill="#dc2626"/>
+<circle cx="267.1" cy="89.6" r="3" fill="#dc2626"/>
+<circle cx="530.0" cy="40.0" r="3" fill="#dc2626"/>
+<polygon points="70.0,113.3 135.7,107.0 267.1,82.9 530.0,40.0 530.0,50.4 267.1,101.0 135.7,112.0 70.0,116.3" fill="#16a34a" fill-opacity="0.12"/>
+<path d="M70.0,114.9 L135.7,109.9 L267.1,93.3 L530.0,40.0" fill="none" stroke="#16a34a" stroke-width="2"/>
+<circle cx="70.0" cy="114.9" r="3" fill="#16a34a"/>
+<circle cx="135.7" cy="109.9" r="3" fill="#16a34a"/>
+<circle cx="267.1" cy="93.3" r="3" fill="#16a34a"/>
+<circle cx="530.0" cy="40.0" r="3" fill="#16a34a"/>
+<polygon points="70.0,113.1 135.7,105.9 267.1,79.4 530.0,40.0 530.0,42.6 267.1,100.0 135.7,113.0 70.0,117.1" fill="#9333ea" fill-opacity="0.12"/>
+<path d="M70.0,115.4 L135.7,109.9 L267.1,91.2 L530.0,40.0" fill="none" stroke="#9333ea" stroke-width="2"/>
+<circle cx="70.0" cy="115.4" r="3" fill="#9333ea"/>
+<circle cx="135.7" cy="109.9" r="3" fill="#9333ea"/>
+<circle cx="267.1" cy="91.2" r="3" fill="#9333ea"/>
+<circle cx="530.0" cy="40.0" r="3" fill="#9333ea"/>
+<polygon points="70.0,104.3 135.7,97.6 267.1,92.6 530.0,105.9 530.0,170.4 267.1,115.0 135.7,114.6 70.0,116.3" fill="#ea580c" fill-opacity="0.12"/>
+<path d="M70.0,111.5 L135.7,107.5 L267.1,106.1 L530.0,143.5" fill="none" stroke="#ea580c" stroke-width="2"/>
+<circle cx="70.0" cy="111.5" r="3" fill="#ea580c"/>
+<circle cx="135.7" cy="107.5" r="3" fill="#ea580c"/>
+<circle cx="267.1" cy="106.1" r="3" fill="#ea580c"/>
+<circle cx="530.0" cy="143.5" r="3" fill="#ea580c"/>
+<polygon points="70.0,113.0 135.7,105.8 267.1,80.5 530.0,40.0 530.0,40.0 267.1,96.8 135.7,110.6 70.0,115.7" fill="#0891b2" fill-opacity="0.12"/>
+<path d="M70.0,114.4 L135.7,108.3 L267.1,89.6 L530.0,40.0" fill="none" stroke="#0891b2" stroke-width="2"/>
+<circle cx="70.0" cy="114.4" r="3" fill="#0891b2"/>
+<circle cx="135.7" cy="108.3" r="3" fill="#0891b2"/>
+<circle cx="267.1" cy="89.6" r="3" fill="#0891b2"/>
+<circle cx="530.0" cy="40.0" r="3" fill="#0891b2"/>
+<polygon points="70.0,109.6 135.7,99.2 267.1,60.8 530.0,40.0 530.0,40.0 267.1,90.1 135.7,108.0 70.0,114.1" fill="#4b5563" fill-opacity="0.12"/>
+<path d="M70.0,112.3 L135.7,104.3 L267.1,78.6 L530.0,40.0" fill="none" stroke="#4b5563" stroke-width="2"/>
+<circle cx="70.0" cy="112.3" r="3" fill="#4b5563"/>
+<circle cx="135.7" cy="104.3" r="3" fill="#4b5563"/>
+<circle cx="267.1" cy="78.6" r="3" fill="#4b5563"/>
+<circle cx="530.0" cy="40.0" r="3" fill="#4b5563"/>
+<rect x="544" y="41" width="12" height="12" fill="#2563eb"/>
+<text x="562" y="51" fill="#111827">S-1 single</text>
+<rect x="544" y="61" width="12" height="12" fill="#dc2626"/>
+<text x="562" y="71" fill="#111827">S-1 iso-overhead</text>
+<rect x="544" y="81" width="12" height="12" fill="#16a34a"/>
+<text x="562" y="91" fill="#111827">S-mean</text>
+<rect x="544" y="101" width="12" height="12" fill="#9333ea"/>
+<text x="562" y="111" fill="#111827">S-median</text>
+<rect x="544" y="121" width="12" height="12" fill="#ea580c"/>
+<text x="562" y="131" fill="#111827">S-filter</text>
+<rect x="544" y="141" width="12" height="12" fill="#0891b2"/>
+<text x="562" y="151" fill="#111827">SET (proposed)</text>
+<rect x="544" y="161" width="12" height="12" fill="#4b5563"/>
+<text x="562" y="171" fill="#111827">Oracle</text>
+</svg>

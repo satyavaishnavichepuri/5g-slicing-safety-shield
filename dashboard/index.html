@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5G Slicing Safety Shield</title>
+<link rel="stylesheet" href="styles.css">
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">◈</span>
+    <div>
+      <div class="title">5G Slicing Safety Shield</div>
+      <div class="subtitle">Trust-conditioned set-valued safety shield · abstract 5G slicing simulator (not a validated NR stack)</div>
+    </div>
+  </div>
+  <div class="status" id="status">connecting…</div>
+</header>
+
+<div class="layout">
+<aside class="sidebar">
+  <section>
+    <h3>Simulation</h3>
+    <div class="row">
+      <button id="btnPlay" class="primary">▶ Play</button>
+      <button id="btnPause">❚❚ Pause</button>
+      <button id="btnStep">Step +10</button>
+    </div>
+    <label>Speed <span id="speedVal">8</span> slots/s
+      <input type="range" id="speed" min="1" max="40" value="8"></label>
+    <label>Traffic load × <span id="loadVal">1.00</span>
+      <input type="range" id="load" min="0.4" max="1.6" step="0.05" value="1.0"></label>
+  </section>
+  <section>
+    <h3>Controller</h3>
+    <label>Allocation policy <select id="policy"></select></label>
+    <label>Primary safety layer <select id="primary"></select></label>
+    <label>Security orchestration <select id="security"></select></label>
+    <div class="label">Compare side-by-side</div>
+    <div id="compareBoxes" class="checks"></div>
+    <label class="inline"><input type="checkbox" id="nbEnabled" checked> neighbour source available (ν = 3)</label>
+    <label>Seed <input type="number" id="seed" value="1" min="0"></label>
+    <button id="btnReset" class="wide">Apply &amp; restart</button>
+  </section>
+  <section>
+    <h3>Attacks &amp; faults</h3>
+    <label>Attack <select id="attackKind"></select></label>
+    <label>Magnitude ε (× noise σ) <span id="epsVal">8</span>
+      <input type="range" id="eps" min="1" max="16" value="8"></label>
+    <label>Duration (slots, 0 = until stopped) <input type="number" id="attackDur" value="200" min="0"></label>
+    <button id="btnAttack" class="danger wide">Launch attack</button>
+    <button id="btnStopAll" class="wide">Stop all attacks</button>
+    <div class="label">Infrastructure failure</div>
+    <label>Capacity lost <span id="sevVal">50</span>%
+      <input type="range" id="sev" min="10" max="80" value="50"></label>
+    <label class="inline"><input type="checkbox" id="announced" checked> preceded by degradation precursor</label>
+    <button id="btnFailure" class="warn wide">Trigger failure</button>
+  </section>
+  <section>
+    <h3>Event log</h3>
+    <ul id="events" class="events"></ul>
+  </section>
+</aside>
+
+<main>
+  <nav class="tabs">
+    <button data-tab="overview" class="active">Network overview</button>
+    <button data-tab="security">Security monitoring</button>
+    <button data-tab="shield">Safety shield</button>
+    <button data-tab="compare">Controller comparison</button>
+    <button data-tab="research">Research evaluation</button>
+  </nav>
+
+  <section id="tab-overview" class="tab active">
+    <div class="cards" id="sliceCards"></div>
+    <div class="grid2">
+      <div class="panel"><h4>Latency per slice (ms, log scale) <span class="hint">dashed = SLA</span></h4><canvas id="chDelay"></canvas></div>
+      <div class="panel"><h4>Throughput per slice (Mbit/s)</h4><canvas id="chThr"></canvas></div>
+      <div class="panel"><h4>Applied PRB allocation &amp; available capacity</h4><canvas id="chPrb"></canvas></div>
+      <div class="panel"><h4>Offered load (legitimate + attack traffic, Mbit/s)</h4><canvas id="chLoad"></canvas></div>
+      <div class="panel"><h4>Packet loss (fraction of legitimate traffic)</h4><canvas id="chLoss"></canvas></div>
+      <div class="panel"><h4>SLA status (rolling 200 slots)</h4><div id="slaTable"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-security" class="tab">
+    <div class="grid2">
+      <div class="panel"><h4>Active attacks &amp; faults</h4><div id="attackTable"></div></div>
+      <div class="panel"><h4>Evidence sources <span class="hint">trust = Beta reputation from cross-source consistency</span></h4><div id="sourceTable"></div></div>
+      <div class="panel"><h4>Source trust scores</h4><canvas id="chTrust"></canvas></div>
+      <div class="panel"><h4>IDS attack probability per slice</h4><canvas id="chIds"></canvas></div>
+      <div class="panel"><h4>Fault prediction P(capacity fault within 10 slots)</h4><canvas id="chPred"></canvas></div>
+      <div class="panel"><h4>Security actions &amp; anomalies</h4><div id="secLog"></div></div>
+    </div>
+  </section>
+
+  <section id="tab-shield" class="tab">
+    <div class="cards" id="shieldCards"></div>
+    <div class="grid2">
+      <div class="panel"><h4>Proposed vs verified allocation (latest slot)</h4><canvas id="chAlloc"></canvas></div>
+      <div class="panel"><h4>Plausible state set vs ground truth (latest slot)</h4><div id="stateTable"></div></div>
+      <div class="panel"><h4>Constraints evaluated (worst case over the plausible set)</h4><div id="constraintTable"></div></div>
+      <div class="panel"><h4>URLLC PRBs: proposed vs verified</h4><canvas id="chUrllc"></canvas></div>
+      <div class="panel span2"><h4>Decision log (rejected / projected / fallback)</h4><div id="decisionLog"></div></div>
+      <div class="panel span2"><h4>Full explanation of the latest decision</h4><pre id="explain"></pre></div>
+    </div>
+  </section>
+
+  <section id="tab-compare" class="tab">
+    <p class="note">All compared controllers run in lock-step on the same seed: identical exogenous traffic, faults and attacks. Metrics are rolling over the last 200 slots.</p>
+    <div class="panel"><div id="compareTable"></div></div>
+    <div class="grid2">
+      <div class="panel"><h4>URLLC SLA violation rate (rolling)</h4><canvas id="chCmpViol"></canvas></div>
+      <div class="panel"><h4>eMBB throughput vs URLLC PRBs (efficiency cost)</h4><canvas id="chCmpEff"></canvas></div>
+    </div>
+  </section>
+
+  <section id="tab-research" class="tab">
+    <div id="researchMissing" class="note hidden">No experiment results yet. Run <code>python -m slice_safety_shield all</code>.</div>
+    <div class="panel"><h4>H1 kill-test decision (pre-registered rules)</h4><div id="h1Decision"></div></div>
+    <div class="grid2">
+      <div class="panel"><h4>Retained protection (RP) with 95% bootstrap CI</h4>
+        <div class="filters">policy <select id="rpPolicy"></select> attacker <select id="rpLevel"><option>K0</option><option selected>K1</option><option>K2</option></select> ν <select id="rpNu"><option>3</option><option>2</option></select></div>
+        <div id="rpTable" class="scroll"></div></div>
+      <div class="panel"><h4>Figure</h4><div class="filters"><select id="figSel"></select></div><div id="figView" class="figview"></div></div>
+    </div>
+    <div class="panel"><h4>Scenario suite (mean [95% CI] over seeds)</h4>
+      <div class="filters">policy <select id="scPolicy"></select> metric <select id="scMetric"></select></div>
+      <div id="scenarioTable" class="scroll"></div></div>
+    <div class="panel"><h4>Paired Wilcoxon tests: SET vs baselines (Holm-corrected)</h4><div class="filters">policy <select id="tPolicy"></select> metric <select id="tMetric"><option>viol_URLLC</option><option>any_viol</option></select></div><div id="testTable" class="scroll"></div></div>
+    <div class="grid2">
+      <div class="panel"><h4>Ablation of the set-valued shield (heuristic policy)</h4><div id="ablTable" class="scroll"></div></div>
+      <div class="panel"><h4>Security orchestration</h4><div id="secTable" class="scroll"></div></div>
+      <div class="panel"><h4>Federated IDS under Byzantine clients</h4><div id="flTable" class="scroll"></div></div>
+      <div class="panel"><h4>Calibration &amp; models</h4><div id="calTable"></div></div>
+    </div>
+    <div class="panel"><h4>Raw data</h4><div id="downloads"></div></div>
+  </section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

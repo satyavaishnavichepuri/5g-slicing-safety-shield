@@ -1,0 +1,1 @@
+pilot RP_S1 95% CI half-width with 10 seeds = 0.095; chosen N = 20

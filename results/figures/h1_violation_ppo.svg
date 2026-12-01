@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Inter,Segoe UI,Arial" font-size="12">
+<rect width="720" height="420" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="600" fill="#111827">URLLC violation rate in attack windows (eps=8.0, ppo)</text>
+<line x1="70" x2="530" y1="360.0" y2="360.0" stroke="#e5e7eb"/>
+<text x="62" y="364.0" text-anchor="end" fill="#4b5563">0</text>
+<line x1="70" x2="530" y1="283.8" y2="283.8" stroke="#e5e7eb"/>
+<text x="62" y="287.8" text-anchor="end" fill="#4b5563">0.005</text>
+<line x1="70" x2="530" y1="207.6" y2="207.6" stroke="#e5e7eb"/>
+<text x="62" y="211.6" text-anchor="end" fill="#4b5563">0.01</text>
+<line x1="70" x2="530" y1="131.4" y2="131.4" stroke="#e5e7eb"/>
+<text x="62" y="135.4" text-anchor="end" fill="#4b5563">0.015</text>
+<line x1="70" x2="530" y1="55.2" y2="55.2" stroke="#e5e7eb"/>
+<text x="62" y="59.2" text-anchor="end" fill="#4b5563">0.02</text>
+<line x1="146.7" x2="146.7" y1="360" y2="365" stroke="#6b7280"/>
+<text x="146.7" y="379" text-anchor="middle" fill="#4b5563">K1 nu=3</text>
+<line x1="300.0" x2="300.0" y1="360" y2="365" stroke="#6b7280"/>
+<text x="300.0" y="379" text-anchor="middle" fill="#4b5563">K2 nu=3</text>
+<line x1="453.3" x2="453.3" y1="360" y2="365" stroke="#6b7280"/>
+<text x="453.3" y="379" text-anchor="middle" fill="#4b5563">K1 nu=2</text>
+<line x1="70" x2="530" y1="360" y2="360" stroke="#6b7280"/>
+<line x1="70" x2="70" y1="40" y2="360" stroke="#6b7280"/>
+<text x="300.0" y="406" text-anchor="middle" fill="#111827"></text>
+<text transform="translate(18,200.0) rotate(-90)" text-anchor="middle" fill="#111827">URLLC SLA violation rate</text>
+<rect x="85.3" y="344.8" width="14.1" height="15.2" fill="#2563eb"/>
+<rect x="238.7" y="344.8" width="14.1" height="15.2" fill="#2563eb"/>
+<rect x="392.0" y="344.8" width="14.1" height="15.2" fill="#2563eb"/>
+<rect x="100.7" y="101.0" width="14.1" height="259.0" fill="#dc2626"/>
+<rect x="254.0" y="101.0" width="14.1" height="259.0" fill="#dc2626"/>
+<rect x="407.3" y="131.4" width="14.1" height="228.6" fill="#dc2626"/>
+<rect x="116.0" y="360.0" width="14.1" height="0.0" fill="#16a34a"/>
+<rect x="269.3" y="360.0" width="14.1" height="0.0" fill="#16a34a"/>
+<rect x="422.7" y="360.0" width="14.1" height="0.0" fill="#16a34a"/>
+<rect x="131.3" y="177.1" width="14.1" height="182.9" fill="#9333ea"/>
+<rect x="284.7" y="207.6" width="14.1" height="152.4" fill="#9333ea"/>
+<rect x="438.0" y="207.6" width="14.1" height="152.4" fill="#9333ea"/>
+<rect x="146.7" y="161.9" width="14.1" height="198.1" fill="#ea580c"/>
+<rect x="300.0" y="161.9" width="14.1" height="198.1" fill="#ea580c"/>
+<rect x="453.3" y="207.6" width="14.1" height="152.4" fill="#ea580c"/>
+<rect x="162.0" y="55.2" width="14.1" height="304.8" fill="#0891b2"/>
+<rect x="315.3" y="40.0" width="14.1" height="320.0" fill="#0891b2"/>
+<rect x="468.7" y="40.0" width="14.1" height="320.0" fill="#0891b2"/>
+<rect x="177.3" y="360.0" width="14.1" height="0.0" fill="#4b5563"/>
+<rect x="330.7" y="360.0" width="14.1" height="0.0" fill="#4b5563"/>
+<rect x="484.0" y="360.0" width="14.1" height="0.0" fill="#4b5563"/>
+<rect x="192.7" y="222.9" width="14.1" height="137.1" fill="#ca8a04"/>
+<rect x="346.0" y="222.9" width="14.1" height="137.1" fill="#ca8a04"/>
+<rect x="499.3" y="222.9" width="14.1" height="137.1" fill="#ca8a04"/>
+<rect x="544" y="41" width="12" height="12" fill="#2563eb"/>
+<text x="562" y="51" fill="#111827">Unprotected</text>
+<rect x="544" y="61" width="12" height="12" fill="#dc2626"/>
+<text x="562" y="71" fill="#111827">S-1 single</text>
+<rect x="544" y="81" width="12" height="12" fill="#16a34a"/>
+<text x="562" y="91" fill="#111827">S-1 iso-overhead</text>
+<rect x="544" y="101" width="12" height="12" fill="#9333ea"/>
+<text x="562" y="111" fill="#111827">S-mean</text>
+<rect x="544" y="121" width="12" height="12" fill="#ea580c"/>
+<text x="562" y="131" fill="#111827">S-median</text>
+<rect x="544" y="141" width="12" height="12" fill="#0891b2"/>
+<text x="562" y="151" fill="#111827">S-filter</text>
+<rect x="544" y="161" width="12" height="12" fill="#4b5563"/>
+<text x="562" y="171" fill="#111827">SET (proposed)</text>
+<rect x="544" y="181" width="12" height="12" fill="#ca8a04"/>
+<text x="562" y="191" fill="#111827">Oracle</text>
+</svg>
